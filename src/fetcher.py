@@ -7,7 +7,6 @@ NAME_RE = re.compile(r"^\s*([A-Za-z0-9._-]+)")
 
 
 def _normalize(name: str) -> str:
-    # PEP 503
     return re.sub(r"[-_.]+", "-", name).lower()
 
 
